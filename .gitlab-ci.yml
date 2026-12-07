@@ -61,6 +61,4 @@ sonarcloud:
     SONAR_TOKEN: $SONAR_TOKEN
   rules:
     - if: $CI_COMMIT_BRANCH == "main" || $CI_PIPELINE_SOURCE == "merge_request_event"
-      variables:
-        - $SONAR_TOKEN != ""
   allow_failure: true
