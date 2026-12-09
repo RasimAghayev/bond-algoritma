@@ -14,6 +14,10 @@ use Illuminate\Support\Facades\Artisan;
 |
 */
 
-Artisan::command('inspire', /** @psalm-cli-only */ function (): void {
+$command = Artisan::command('inspire', function (): void {
     $this->comment(Inspiring::quote());
-})->purpose('Display an inspiring quote');
+});
+
+if (PHP_SAPI === 'cli') {
+    $command->purpose('Display an inspiring quote');
+}
