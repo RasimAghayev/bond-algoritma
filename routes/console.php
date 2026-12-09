@@ -14,6 +14,6 @@ use Illuminate\Support\Facades\Artisan;
 |
 */
 
-Artisan::command('inspire', function (): void {
+Artisan::command('inspire', /** @psalm-cli-only */ function (): void {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
