@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "bond-algoritma"
+abstract: "Community standards and project documentation for bond-algoritma (Laravel, PHP, Node.js, Laravel Mix, Docker, PHPStan)."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/bond-algoritma"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
