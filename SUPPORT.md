@@ -39,13 +39,6 @@ Maintainers are typically available:
 1. **Search existing discussions/issues** — your question may already be answered
 2. **Check the documentation**:
    - [README.md](README.md)
-   - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
-   - [docs/OPERATIONS.md](docs/OPERATIONS.md)
-3. **Run diagnostics**:
-   ```bash
-   make verify
-   make doctor
-   ```
 
 ## Contributing to Support
 
