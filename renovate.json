@@ -20,6 +20,7 @@
       "matchManagers": [
         "composer",
         "dockerfile",
+        "docker-compose",
         "github-actions",
         "npm"
       ],
