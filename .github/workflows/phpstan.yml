@@ -2,9 +2,9 @@ name: PHPStan Static Analysis
 
 on:
   push:
-    branches: [main]
+    branches: [test, preview, main]
   pull_request:
-    branches: [main]
+    branches: [test, preview, main]
 
 permissions:
   contents: read
