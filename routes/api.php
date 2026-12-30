@@ -21,9 +21,11 @@ use App\Http\Controllers\API\PurchaseOrderController;
 //     return $request->user();
 // });
 
-Route::apiResource('bonds', BondController::class);
-Route::apiResource('purchase_orders', PurchaseOrderController::class);
+Route::middleware('auth:sanctum')->group(function () {
+    Route::apiResource('bonds', BondController::class);
+    Route::apiResource('purchase_orders', PurchaseOrderController::class);
 
-Route::get('bonds/{id}/payouts', [BondController::class,'payouts']);
-Route::post('bonds/{id}/order', [PurchaseOrderController::class,'store']);
-Route::get('bond/order/{id}', [BondController::class,'order']);
+    Route::get('bonds/{id}/payouts', [BondController::class,'payouts']);
+    Route::post('bonds/{id}/order', [PurchaseOrderController::class,'store']);
+    Route::get('bond/order/{id}', [BondController::class,'order']);
+});
